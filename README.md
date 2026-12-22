@@ -1,6 +1,10 @@
 # Animal Image Classifier
 
-Classify animal photos with an EfficientNetB0 transfer-learning model across 90 animal classes. The repository includes a ready-to-run Gradio app and the trained Keras model.
+## About
+
+Animal Image Classifier is an image-classification app for recognizing animals in uploaded photos. It uses an EfficientNetB0 architecture with transfer learning to predict across 90 supported animal classes. The repository includes the trained Keras model and its class labels, so you can run predictions without training the model yourself.
+
+Upload an image through the Gradio interface to see the three highest-scoring class predictions. Before inference, the app corrects the image's EXIF orientation, converts it to RGB, and resizes it to 224x224 pixels. The project reports **92.84% test accuracy**; the confusion matrix is shown below.
 
 ## Features
 
